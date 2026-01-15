@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I’m Bence 👋  
+Entry-level IT Support / Help Desk candidate based in Hungary.
 
-<!--
-**bencebozsonyik/bencebozsonyik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Skills:
+- Windows 10/11 troubleshooting
+- Basic networking (DNS, DHCP, TCP/IP)
+- Hardware diagnostics
+- PowerShell fundamentals
 
-Here are some ideas to get you started:
+Projects:
+- IT Support Notes
+- Home lab documentation
+- PowerShell scripts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Goal:
+Looking for my first IT Support / Help Desk role.
